@@ -1,6 +1,9 @@
-const CheckboxInput = ({marca, tarea}) => {
+import './CheckboxInput.scss'
+
+const CheckboxInput = ({ marca, tarea }) => {
     return (
-        <input 
+        <input
+            className="checkbox-input"
             type="checkbox"
             checked={tarea.completada}
             onChange={() => marca(tarea.id)}

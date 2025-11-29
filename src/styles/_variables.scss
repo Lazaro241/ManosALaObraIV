@@ -1,0 +1,20 @@
+$grid-unit: 8px;
+
+$color-black: #000000;
+$color-white: #FFFFFF;
+
+$color-dark-bg: #121212;
+$color-dark-surface: #1e1e1e;
+$color-dark-text: $color-white;
+$color-dark-white50: rgba(255, 255, 255, 0.5);
+$color-dark-white20: rgba(255, 255, 255, 0.2);
+
+$color-input-bg: #27272a;
+$color-input-border: #3f3f46;
+
+$color-light-bg: $color-white;
+$color-light-text: $color-black;
+$color-light-black50: rgba(0, 0, 0, 0.5);
+$color-light-black10: rgba(0, 0, 0, 0.1);
+
+$font-family-main: 'Roboto', sans-serif;

@@ -1,7 +1,10 @@
-const MainLayout = ({titulo, children}) => {
+import './MainLayout.scss'
+
+const MainLayout = ({ titulo, children }) => {
     return (
-        <div className="contenedor">
-            <h2 className="titulo">{titulo}</h2>
+        <div className="main-layout">
+            <h1 className="header">{titulo}</h1>
+            <hr className="divider" />
             {children}
         </div>
     )

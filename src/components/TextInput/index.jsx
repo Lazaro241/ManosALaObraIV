@@ -1,12 +1,10 @@
-const TextInput = ({value, style, placeholder, onChange}) => {
-    const inputStyle = {
-        primary: "barraAddTarea"
-    }
+import './TextInput.scss'
 
+const TextInput = ({ value, placeholder, onChange }) => {
     return (
         <input
             type="text"
-            className={inputStyle[style]}
+            className="text-input"
             placeholder={placeholder}
             onChange={onChange}
             value={value}

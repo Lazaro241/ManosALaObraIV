@@ -1,0 +1,25 @@
+@import '../../styles/variables';
+
+.item-tarea {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    gap: 8px;
+    width: 100%;
+
+    .tarea-texto {
+        flex: 1;
+        font-size: 24px;
+        color: $color-dark-text;
+        text-align: left;
+
+        &.completada {
+            text-decoration: line-through;
+        }
+    }
+
+    .acciones {
+        display: flex;
+        gap: 8px;
+    }
+}

@@ -1,12 +1,11 @@
-const Button = ({ variant, onClick, children }) => {
-  const buttonStyles = {
-    primary: 'botonAddTarea',
-    danger: 'botonEliminar'
-  };
+import './Button.scss'
+
+const Button = ({ variant = 'text', onClick, children }) => {
+  const className = `btn btn--${variant}`;
 
   return (
-    <button 
-      className={buttonStyles[variant]} 
+    <button
+      className={className}
       onClick={onClick}
     >
       {children}

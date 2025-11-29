@@ -1,16 +1,22 @@
 import CheckboxInput from "../CheckboxInput"
 import Button from "../Button"
+import { FaTrash } from 'react-icons/fa';
+import './ItemTarea.scss'
 
-const ItemTarea = ({tarea, onEliminar, onCompletar}) => {
-    return (
-        <tr style={{ textDecoration: tarea.completada ? 'line-through' : 'none' }}>
-            <td><CheckboxInput marca = {onCompletar} tarea = {tarea}/></td>
-            <td>{tarea.texto}</td>
-            <td>
-              <Button variant="danger" onClick={() => onEliminar(tarea.id)}>Eliminar</Button>
-            </td>
-          </tr>
-    )
+const ItemTarea = ({ tarea, onEliminar, onCompletar }) => {
+  return (
+    <div className="item-tarea">
+      <CheckboxInput marca={onCompletar} tarea={tarea} />
+      <span className={`tarea-texto ${tarea.completada ? 'completada' : ''}`}>
+        {tarea.texto}
+      </span>
+      <div className="acciones">
+        <Button variant="icon" onClick={() => onEliminar(tarea.id)}>
+          <FaTrash />
+        </Button>
+      </div>
+    </div>
+  )
 }
 
 export default ItemTarea;

@@ -1,30 +1,19 @@
 import ItemTarea from "../ItemTarea"
+import './TablaTareas.scss'
 
 const TablaTareas = ({tareas, onEliminar, onCompletar}) => {
     return (
-        <table className="tabla">
-        <thead>
-          <tr>
-            <th>Completado</th>
-            <th>Tarea</th>
-            <th>Eliminar</th>
-          </tr>
-        </thead>
-        <tbody className="checkboxTarea">
+        <div className="tabla-tareas">
           {tareas.length === 0 ? (
-            <tr>
-                <td colSpan="3" style={{ textAlign: 'center', padding: '1rem' }}>
-                  No hay tareas pendientes
-                </td>
-              </tr>
+            <div className="empty-state">
+              No hay tareas pendientes
+            </div>
           ) : (
             tareas.map((tarea) => (
-              <ItemTarea tarea={tarea} onEliminar={onEliminar} onCompletar={onCompletar} />
+              <ItemTarea key={tarea.id} tarea={tarea} onEliminar={onEliminar} onCompletar={onCompletar} />
             ))
           )}
-            
-        </tbody>
-      </table>
+        </div>
     )
 }
 

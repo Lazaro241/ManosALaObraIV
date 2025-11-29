@@ -1,0 +1,14 @@
+@import '../../styles/variables';
+
+.tabla-tareas {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    .empty-state {
+        text-align: center;
+        padding: 16px;
+        color: $color-dark-white50;
+        font-size: 16px;
+    }
+}

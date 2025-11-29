@@ -1,0 +1,28 @@
+@import '../../styles/variables';
+
+.main-layout {
+    width: 100%;
+    max-width: 512px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.header {
+    font-size: 36px;
+    color: $color-dark-text;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.divider {
+    height: 2px;
+    background-color: $color-dark-white20;
+    border: none;
+    margin-bottom: 24px;
+    width: 100%;
+}

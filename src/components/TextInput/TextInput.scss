@@ -1,0 +1,15 @@
+@import '../../styles/variables';
+
+.text-input {
+    border: none;
+    background: transparent;
+    color: $color-dark-text;
+    font-family: $font-family-main;
+    font-size: 24px;
+    width: 100%;
+    outline: none;
+
+    &::placeholder {
+        color: $color-dark-white50;
+    }
+}
